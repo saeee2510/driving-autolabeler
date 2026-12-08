@@ -1,0 +1,9 @@
+[project]
+name = "driving-autolabeler"
+version = "0.1.0"
+description = "PyTorch auto-labeling and edge-case mining for driving scenes (KITTI)"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
